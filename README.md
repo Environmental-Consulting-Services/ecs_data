@@ -65,7 +65,3 @@ Be sure to replace the placeholders with actual values from your Atlas setup.
 - **Future Structure:** In the future, this repository may contain environment-specific folders such as `staging/`, `prod/`, etc. Please use the appropriate folder for your restore needs.
 
 ---
-
-## Questions?
-
-For any issues related to data restoration, please contact the LlamaLogic development team.
